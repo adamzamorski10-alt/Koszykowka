@@ -60,3 +60,10 @@
 5. Continue press-break/trap handling and outlet decisions as a PG.
 6. Build repeatable shooting mechanics and game-relevant shot selection; do not overreact to tiny samples.
 7. Continue developing rebounding, defense and playmaking; obtain more game evidence before judging these areas.
+
+
+## Athletic development update — 2026-11-30
+- User reports currently feeling physically good and perceiving recent improvement in jump height and ability to remain airborne.
+- Very rough self-estimates: standing reach approximately 240 cm (user initially estimated 230 cm, then revised upward to around 240 cm); two-foot approach jump touch approximately 303 cm. The implied difference is roughly 63 cm, but neither measurement has been standardized or independently verified.
+- Treat this only as a preliminary estimate, not a tested vertical-jump result. Retest with a measured standing reach and consistent wall/Vertec-style touch protocol, using the same surface and warm-up.
+- Athletic goal: improve vertical jump to support finishing against taller defenders. Development must remain gradual, age-appropriate and low-volume, with emphasis on takeoff mechanics, landing control, strength foundations and basketball-specific timing—not maximal jump volume.
