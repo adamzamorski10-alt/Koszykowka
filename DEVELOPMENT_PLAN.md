@@ -94,3 +94,19 @@ For games: minutes and stats if known; describe possessions or situations rather
 6. Maintain first-step explosiveness, rebounding and left-hand finishing; avoid unnecessary high-volume jumping.
 ### Workload
 - Nov 27's approximately one-hour individual session plus 5v5 counts as one substantial combined load. No pain/fatigue details were provided. Allow recovery; do not add extra hard finishing or jump volume immediately, particularly during the Dec 6 match preparation block.
+
+
+## Updated phase — Nov 30 evidence: evasive finishing transfer in 2v2
+### New evidence
+- One-dribble close-range pull-up warm-up estimated at ~25%; exact attempts/locations unknown. User reports form felt better during the set.
+- Partner drive/finish drill against a similar-age/similar-size defender (~180 cm, ~69 kg): approximately 13/20 successful actions, including roughly 3/5 jump shots; exact made-shot count and success definition are unclear.
+- In 2v2 against older/heavier opponents of approximately the user's height, with younger/shorter teammates, user reports scoring all team points, 3 rebounds, ~10/14 close finishes, ~3/6 midrange shots, no blocks and no turnovers. A few close shots rolled out.
+- 3PT practice estimated ~25%; exact attempts/protocol unknown. No 2v2 3PT makes reported, with exact attempts also unknown. User feels shooting mechanics are improving.
+### Interpretation and priorities
+1. **Evasive finishing is showing promising small-sided transfer:** maintain varied release timing, angle and hand, and the ability to finish without presenting the ball to the shot blocker. The reported 10/14 and zero blocks/turnovers are encouraging but are not yet a stable game rate or evidence of equivalent 5v5 performance.
+2. **Preserve secure gather and ball protection:** zero turnovers today is positive; confirm this across more live sessions. Keep ball protected and body balanced through takeoff.
+3. **Improve decisions against rim protection:** finish when the lane is available; use a controlled delayed/changed release or two-foot stop when the defender commits; pass/reset if help closes the lane. Do not jump into defenders or attempt unsafe mid-air collisions.
+4. **Midrange pull-up:** 3/6 off dribble/step-back is promising but small; repeat with a consistent protocol and track locations.
+5. **Three-point shot:** keep mechanics the focus. Today's ~25% estimate and no 2v2 makes lack exact attempt counts and cannot establish a trend. Record makes/attempts, spots, shot type and form quality; progress distance only while mechanics remain repeatable.
+### Workload
+- Nov 30 partner finishing, shooting and 2v2 count as one meaningful combined session. Duration, RPE, fatigue and pain were not reported. Adjust the remaining week's work to recovery and club schedule; avoid adding volume just because today's results were encouraging.
