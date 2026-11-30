@@ -118,3 +118,15 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Live-play ball security: ball slipped from hands about twice; user suspects small hand size contributes. Cause is unverified; record as a ball-security observation, not a confirmed anatomical limitation.
 - Other live-play observations: approximately 3 rebounds; user reports comfortably beating one defender and receiving positive feedback about explosiveness/quickness.
 - Interpretation: practice drill percentages and untracked 5v5 finishing are different evidence types; do not compare them directly or infer a stable game finishing percentage.
+
+
+### 2026-11-30 — Partner finishing and 2v2
+- Close-range one-dribble pull-up warm-up: approximately 25% by user estimate; exact attempts, spots and conditions not recorded. User felt form improved during the set. Not comparable to prior standardized shooting tests.
+- Partner drive/finish drill against same-age, similar-size defender (~180 cm, ~69 kg): approximately 13/20 successful actions overall. Roughly 3/5 were jump shots; remaining actions were drives/finishes. Success definition and exact makes for drives were not fully specified.
+- 2v2 close finishing: approximately 10/14 made (71.4%), according to user estimate; no blocks and no turnovers reported. A few balls rolled out.
+- 2v2 midrange: approximately 3/6 made (50%), often after a dribble/step-back.
+- 2v2 3PT: no makes reported; exact attempts not supplied.
+- Separate 3PT practice: approximately 25% estimated; exact attempt count and protocol not recorded. User reports mechanics are improving, but no makes during 2v2.
+- Rebounds: 3 reported; user reports scoring all points for his team.
+- Context: teammates were younger/shorter; opponents were older, heavier and approximately user's height.
+- Interpretation: promising small-sided finishing sample; keep drill and game-context data distinct. Percentages are estimates and samples are small; no stable shooting/finishing rates can be inferred.
