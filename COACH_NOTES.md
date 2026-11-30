@@ -146,3 +146,26 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 6. Maintain first-step separation, explosiveness and rebounding as strengths; do not add large amounts of jump volume to chase height.
 ### Workload note
 - The approximately one-hour skill session plus subsequent 5v5 is one substantial combined load. No fatigue/pain report was supplied. Prioritize recovery and avoid adding extra hard finishing or jumping work immediately afterward, especially with the Dec 6 match approaching.
+
+
+## 2026-11-30 — Partner finishing and 2v2 review
+### Evidence
+- Close one-dribble pull-up warm-up: user estimates ~25%; exact attempts and spots unknown. User felt form improved during the set.
+- Partner drive/finish drill against a similar-age, similar-height/weight defender (~180 cm, ~69 kg): approximately 13/20 successful actions; about 3/5 were jump shots and the rest drives/finishes. Exact make count and definition of success are unclear.
+- 2v2 against older/heavier opponents of approximately the user's height, with younger/shorter teammates: user reports scoring all of his team's points, 3 rebounds, approximately 10/14 close finishes (71.4%), approximately 3/6 midrange shots (50%), no blocks and no turnovers. A few close attempts rolled out. No 2v2 3PT makes reported; exact attempts unknown.
+- Separate 3PT practice estimated around 25%, without exact attempts/protocol. User feels shooting mechanics are improving.
+- User experimented with varied airborne finishes/fakes and changes of release/side to avoid blocks.
+### Interpretation
+- Encouraging evidence that evasive close finishes are transferring better into small-sided play: reported 10/14 close makes, no blocks and no turnovers against older/heavier opponents. Still a small, informal 2v2 sample; do not equate it with full 5v5 or official-game performance.
+- The previous issue of being stopped/blocked at the rim may be improving when the user varies release timing, angle and finish. Continue to prioritize controlled, balanced finishes and secure gathers rather than jumping into or over defenders. Avoid unsafe mid-air body contact and uncontrolled landings.
+- The partner drill's 13/20 is encouraging but "successful drive" is not clearly defined; it should not be recorded as a 65% made-shot rate.
+- Midrange 3/6 is a small positive sample, especially off dribble/step-back, but needs repeatable testing. The 25% estimates for shooting are not comparable to prior tests because attempts/locations are unknown.
+- Three-point shooting remains a priority for mechanics and game confidence, not volume. No makes in 2v2 and an estimated 25% practice result are insufficient to establish a trend. Track attempts, locations, shot type and mechanics quality next time.
+### Updated coaching priorities
+1. Maintain the emerging ability to finish without being blocked: vary angle, release timing and hand, but keep the ball protected and body balanced.
+2. Secure gather and ball control remain priorities, but today's zero turnovers is a positive sign worth monitoring across more sessions.
+3. Continue reading the rim defender: finish if a clear lane exists; use a delayed/changed release or controlled two-foot finish if the defender commits; pass/reset if help closes the lane.
+4. Maintain midrange pull-up development with a repeatable protocol.
+5. Rebuild and track three-point mechanics from close range to game range; do not chase attempts or treat rough estimates as comparable percentages.
+### Load
+- Partner drill, shooting and 2v2 count as one combined session. Duration, RPE, fatigue and pain were not reported. Account for this as a meaningful training load and avoid automatically adding extra high-intensity work.
