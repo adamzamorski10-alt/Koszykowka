@@ -103,3 +103,12 @@
 - User experimented with varied airborne finishes/fakes and changes of release/side to avoid blocks. Reports several good actions and strong close finishing.
 - Coaching interpretation: encouraging transfer of evasive finishing and advantage creation into small-sided play, especially 10/14 close finishes with no blocks/turnovers. Still a small self-reported sample in 2v2, not equivalent to full 5v5 or official-game conversion. Three-point shot remains a technical development area; do not infer accuracy trend from rough 25% estimates without attempts and repeatable protocol.
 - Workload: partner drill plus 2v2 and shooting occurred in one session; duration and RPE/fatigue/pain not supplied. Count as one combined session and account for it in the week's load.
+
+
+## 2026-11-30 — Athletic status and preliminary jump estimate (self-report)
+- User reports feeling physically good overall and noticing that he is jumping higher and staying airborne longer.
+- Preliminary estimates: standing reach around 240 cm (initial estimate around 230 cm, then revised upward); two-foot approach jump touch around 303 cm. This suggests an estimated difference of approximately 63 cm.
+- These are rough estimates, not standardized measurements. Do not log the implied 63 cm as a verified vertical-jump test or compare it with formal norms.
+- User wants to develop more vertical jump to finish effectively against taller opponents.
+- Coaching note: verify standing reach and approach touch under a consistent protocol before setting a quantitative target. In the meantime, prioritize low-volume, high-quality jump technique, controlled landings and age-appropriate strength; avoid fatigue jumps, maximal-volume plyometrics or adding jump work on top of heavy basketball days.
+- Current status: user reports feeling physically good; no new pain or fatigue was reported in this update.
