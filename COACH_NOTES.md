@@ -169,3 +169,17 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 5. Rebuild and track three-point mechanics from close range to game range; do not chase attempts or treat rough estimates as comparable percentages.
 ### Load
 - Partner drill, shooting and 2v2 count as one combined session. Duration, RPE, fatigue and pain were not reported. Account for this as a meaningful training load and avoid automatically adding extra high-intensity work.
+
+
+## 2026-11-30 — Athletic update: perceived jump improvement
+### Evidence
+- User reports feeling physically good and noticing a recent increase in jump height and ability to stay airborne longer.
+- Approximate self-estimates: standing reach ~240 cm (revised from an initial ~230 cm estimate); two-foot approach touch ~303 cm. Implied difference ~63 cm, but measurement conditions and accuracy are unknown.
+- User's goal is to develop a higher jump to finish over/around taller opponents.
+### Interpretation
+- Treat the perceived improvement as encouraging subjective feedback, not proof of a measured vertical-jump increase. The estimated 63 cm must remain provisional until standing reach and approach touch are measured consistently.
+- A higher jump can help, but finishing advantage also depends on takeoff timing, approach angle, balance, ball protection, release height/touch and avoiding the shot-blocker's body/hand. Do not make "jump over the defender" the default solution; create separation and finish around/away from the contest.
+### Coaching decision
+- Add a gradual athletic-development strand, but do not increase total workload abruptly—especially during the Dec 6 match-preparation week.
+- Use small doses of technically clean jumps while fresh, with full recovery and quiet, controlled landings; pair with age-appropriate basic strength and ankle/calf/hip stability work. No maximal-volume plyometrics, fatigue jumping, weighted depth jumps or deliberate collisions.
+- First establish a repeatable baseline measurement before setting a numerical jump-height target.
