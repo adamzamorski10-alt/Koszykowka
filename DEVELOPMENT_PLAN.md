@@ -110,3 +110,15 @@ For games: minutes and stats if known; describe possessions or situations rather
 5. **Three-point shot:** keep mechanics the focus. Today's ~25% estimate and no 2v2 makes lack exact attempt counts and cannot establish a trend. Record makes/attempts, spots, shot type and form quality; progress distance only while mechanics remain repeatable.
 ### Workload
 - Nov 30 partner finishing, shooting and 2v2 count as one meaningful combined session. Duration, RPE, fatigue and pain were not reported. Adjust the remaining week's work to recovery and club schedule; avoid adding volume just because today's results were encouraging.
+
+
+## Updated phase — Nov 30 athletic development and jump assessment
+### New evidence
+- User reports feeling physically good and perceiving recent improvement in jump height and hang time.
+- Very rough estimates: standing reach ~240 cm (initial estimate ~230 cm, then revised); two-foot approach touch ~303 cm; implied difference ~63 cm. These are unverified estimates, not a standardized vertical-jump result.
+- User wants to improve vertical jump to create more finishing options against taller opponents.
+### Decision
+1. Add measured jump assessment as a supporting development metric; first establish actual standing reach and consistent approach-jump touch before setting a target.
+2. Develop jump ability progressively through quality takeoff mechanics, controlled landing, age-appropriate strength and small doses of jumps while fresh.
+3. Keep basketball skill transfer central: timing, approach angle, balance, secure gather, release height/touch and finishing away from the shot-blocker's reach matter as much as raw jump height.
+4. Do not add high-volume plyometrics or maximal jumps during the Dec 1–6 match-preparation week. Club/SKS and live-play sessions already contribute substantial jumping load; prioritize freshness for the Dec 6 game.
