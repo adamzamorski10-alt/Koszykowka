@@ -90,3 +90,16 @@
 - Coaching takeaway: prioritize a secure two-hand gather when appropriate, strong finger/wrist control without trying to palm the ball, protecting the ball on the far side, and keeping it close to the body through the gather. Progress from controlled no-contact repetitions to light, legal contest; do not seek hard collisions. For reverse finishes, rebuild release height and touch. Keep spin as a secondary counter until it is quick, balanced and connected to the next action.
 - Workload: approximately one hour of individual work followed by 5v5; treat as a substantial combined session. No fatigue, pain or recovery report supplied.
 - Data quality: self-reported drill counts and subjective live-play observations; contest level and exact total live attempts were not tracked.
+
+
+## 2026-11-30 — Partner finishing session + 2v2
+- Warm-up/shooting: practiced close-range one-dribble pull-ups, emphasizing quick transition from dribble into shot. User estimates approximately 25% makes; exact attempts, spots and conditions not recorded. User felt shooting form improved during the set.
+- Live drive/finishing drill: partner (same age, approximately 180 cm and 69 kg) passed the ball from near the basket and defended the drive/finish. User reports approximately 13/20 successful drives/finishes overall. Of these, roughly 3/5 were jump shots; remaining attempts were drives/finishes. User intentionally practiced varied/evasive finishes, including jumping around/over the defender. Small, informal sample; definition of a successful drive versus made basket was not fully specified.
+- 2v2: user's team included younger/shorter players; opponents were older, heavier and approximately user's height. User reports scoring all points for his team.
+- 2v2 close finishes: approximately 10/14 made (71.4%); a few balls rolled out. No blocks and no turnovers reported.
+- 2v2 midrange: approximately 3/6 made (50%), including shots after a dribble and step-back.
+- 2v2 3PT: no makes reported; exact attempts not supplied. Separate three-point practice was estimated at approximately 25%; exact attempt count/protocol not recorded. User reports shooting mechanics are improving, but game 2v2 attempts did not fall.
+- Rebounds: 3 reported.
+- User experimented with varied airborne finishes/fakes and changes of release/side to avoid blocks. Reports several good actions and strong close finishing.
+- Coaching interpretation: encouraging transfer of evasive finishing and advantage creation into small-sided play, especially 10/14 close finishes with no blocks/turnovers. Still a small self-reported sample in 2v2, not equivalent to full 5v5 or official-game conversion. Three-point shot remains a technical development area; do not infer accuracy trend from rough 25% estimates without attempts and repeatable protocol.
+- Workload: partner drill plus 2v2 and shooting occurred in one session; duration and RPE/fatigue/pain not supplied. Count as one combined session and account for it in the week's load.
