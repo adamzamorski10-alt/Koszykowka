@@ -130,3 +130,12 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Rebounds: 3 reported; user reports scoring all points for his team.
 - Context: teammates were younger/shorter; opponents were older, heavier and approximately user's height.
 - Interpretation: promising small-sided finishing sample; keep drill and game-context data distinct. Percentages are estimates and samples are small; no stable shooting/finishing rates can be inferred.
+
+
+### 2026-11-30 — Preliminary jump-reach estimate (unverified)
+- Standing reach: approximately 240 cm by user estimate (initially estimated around 230 cm, then revised upward).
+- Two-foot approach jump touch: approximately 303 cm by user estimate.
+- Implied reach difference: approximately 63 cm.
+- Measurement status: highly approximate; no standardized wall mark, measuring device, protocol or independent verification. Do not treat 63 cm as an established vertical-jump score.
+- User reports feeling physically good and noticing recent improvement in jump height and hang time.
+- Next measurement: record actual standing reach barefoot or in consistent footwear, then 3 controlled approach-jump attempts after warm-up; use the best clearly marked touch and repeat under similar conditions. Record one-foot and two-foot approaches separately if both are assessed.
