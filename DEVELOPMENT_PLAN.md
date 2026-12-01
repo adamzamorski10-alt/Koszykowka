@@ -139,3 +139,9 @@ For games: minutes and stats if known; describe possessions or situations rather
 4. Improve left-hand reception and twin-twin timing; improve right-to-left behind-the-back slowly. Keep behind-the-back out of live play until secure at game speed.
 5. Continue left-side scoring development while preserving balanced right-side options.
 6. No extra jump training this week: Dec 1 club practice already included three small-sided games and jump/landing exposure; protect freshness for Dec 6.
+
+
+## 2026-12-01 — Shooting and ankle update
+- Shooting: user reports improved elbow/ball lift and wrist snap. Warm-up mid-range ~2/5 (both makes clean through the net); informal game 3PT ~2/4, including a between-the-legs-to-step-back shot. These small samples are encouraging but not enough to establish a new accuracy baseline.
+- Continue building a repeatable shooting motion and gradually transfer the between-the-legs/step-back into game-speed reps without sacrificing balance or shot quality. Record exact makes/attempts, spot and shot type.
+- Ankle: user reports no right-ankle pain and full-intensity participation while using blue elastic tape/wrap. Exact tape and application unknown. Monitor symptoms and next-day response; do not treat taping as clearance or protection against all injury.
