@@ -136,3 +136,12 @@
 - Ball handling: do not use behind-the-back in games yet; ratings and ball losses show it is not dependable under pressure. Improve the weak direction with controlled receiving hand position and a lower, more protected transfer. Keep crossover and hesitation as primary game moves because they currently produce separation.
 - Workload: this was a club session with ball-handling, finishing and three small-sided games; count it as a meaningful/high basketball load for the day. Do not add a separate hard jump or conditioning session. No pain or fatigue rating was provided.
 - Data quality: all figures are athlete-reported and approximate. Practice games are not official stats; attempt totals and exact shot classifications are incomplete.
+
+
+## 2026-12-01 — Addendum: shooting improvement and ankle status
+- Shooting mechanics: user reports better elbow/ball lift and a stronger/more complete wrist snap at the end of the shot.
+- Warm-up mid-range: approximately 2/5. Both made shots reportedly went cleanly through the net without contacting the rim. Attempts followed a between-the-legs move into a step-back.
+- In-game three-point shooting: approximately 2/4 in informal small-sided play. One described make followed a between-the-legs move and a slight step-back to create separation. This is a small self-reported sample and not a reliable estimate of three-point ability.
+- Ankle: user reports feeling generally good, no right-ankle pain and ability to play at full intensity. Right ankle is wrapped/taped with blue elastic tape from a roll; exact tape type and application method are unknown.
+- Coaching note: encouraging signs in shot preparation/release, but assess repeatability across sessions and record attempts by distance, spot and shot type. Do not overinterpret 2/5 mid-range or 2/4 three-point samples.
+- Safety note: pain-free play is reassuring, but taping does not establish that the ankle is fully recovered or protected. Monitor pain, swelling, instability/giving-way and next-day response; do not play through symptoms or use tape to conceal them.
