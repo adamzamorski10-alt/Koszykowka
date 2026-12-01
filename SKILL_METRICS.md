@@ -139,3 +139,17 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Measurement status: highly approximate; no standardized wall mark, measuring device, protocol or independent verification. Do not treat 63 cm as an established vertical-jump score.
 - User reports feeling physically good and noticing recent improvement in jump height and hang time.
 - Next measurement: record actual standing reach barefoot or in consistent footwear, then 3 controlled approach-jump attempts after warm-up; use the best clearly marked touch and repeat under similar conditions. Record one-foot and two-foot approaches separately if both are assessed.
+
+
+### 2026-12-01 — Club practice: handling and finishing observations
+- Rhythmic hop-and-dribble, 3 court lengths per hand: right hand approximately 1 ball loss; left hand approximately 3 losses, with perceived improvement over repetitions.
+- Twin-twin / alternating between-the-legs, 2 court lengths: left hand under right leg ~1 loss; right hand under left leg ~3 losses, mainly due to an initially insecure catch/receive with the left hand.
+- Behind-the-back moving dribble: self-rated 5/10 right-to-left and 6.5/10 left-to-right; not considered game-ready due to insufficient speed/precision and turnover risk.
+- Cross-cross: subjectively felt relatively good; user focused on changing center of gravity to improve deception. No rep count or error count supplied.
+- Passing-line layup drill: approximately 4/5 made.
+- Two-basket finishing drill: approximately 15 regular finishes made (exact total attempts not specified); reverse layups 0/2.
+- Three informal small-sided games: 3v4 (team lost 3–2; user scored both team points), 3v3 (team won 5–4; user scored all 5), 3v3 (team won 5–3; user scored all 5). User reports approximately 12 total points across these games, but this is practice-game scoring, not official competition data.
+- Game 2 shot estimate: approximately 4/7; shot classification and attempt total are approximate. Game 1 and Game 3 shot totals not tracked.
+- Game actions: successful first-defender separation; crossover, hesitation/change of pace, eurostep, short jump shots in the paint, and a deceptive between-the-legs/crossover sequence into a left-side eurostep. User reports most scoring came from the left side.
+- Reverse layups in live play: 0/2; reported misses too hard/high or overshooting the rim.
+- Key measurement limitation: do not merge these informal game outcomes with official DALK statistics or treat small samples as stable percentages.
