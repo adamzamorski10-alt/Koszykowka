@@ -171,3 +171,14 @@ All court sessions are skill-focused, not conditioning tests. Adjust to club coa
 
 ## After the game — required review
 Record minutes, points, 2PA/2PM, 3PA/3PM, FTA/FTM, assists, turnovers, rebounds, steals, fouls, role/defender, shot quality and key possessions. Separate official stats from estimates. Review whether the process goals were met, regardless of points.
+
+
+## 2026-12-01 — Club practice report and match-preparation update
+- Ball handling: rhythmic hop-and-dribble 3 lengths per hand; ~1 loss right, ~3 left with left-hand control improving during repetitions. Twin-twin between-the-legs 2 lengths: ~1 loss with left hand under right leg, ~3 losses with right hand under left leg due to insecure left-hand reception. Behind-the-back self-rating: 5/10 right-to-left, 6.5/10 left-to-right; not yet game-ready. Cross-cross felt relatively good.
+- Finishing drills: passing-line layups ~4/5; about 15 regular finishes reported in a separate drill (attempt total unclear); reverse layups 0/2.
+- Live practice: 3v4 (user scored 2 in a 3–2 loss), followed by 3v3 (user scored all 5 in a 5–4 win) and 3v3 (user scored all 5 in a 5–3 win). Reported 12 practice-game points overall; not official competition statistics.
+- Positive: repeatedly beat first defender using crossover/hesitation, scored with left-side drives, eurostep and short jump shots in the paint. Opponents in later games were around user's height and relatively dynamic.
+- Development target: improve second-defender read. If help closes the lane around 2–3 m from rim, do not force a layup; finish only with a real angle, otherwise use a controlled stop/pass/reset or an open balanced short shot.
+- Reverse layup: 0/2 drill and 0/2 live. Use a small low-intensity close-range touch block in future sessions, but do not add high-volume finishing or jump work before Dec 6.
+- Dec 2 individual-before-club work should remain a short 20–25 min low-fatigue primer at most: press-break/ball protection, a few controlled reverse-touch reps and comfortable shooting. Club practice remains the main load. Skip individual work if tired, sore or in pain.
+- Dec 3 SKS remains the final live decision rehearsal; Dec 4 primer and Dec 5 recovery remain unchanged.
