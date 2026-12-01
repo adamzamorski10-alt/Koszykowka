@@ -67,3 +67,13 @@
 - Very rough self-estimates: standing reach approximately 240 cm (user initially estimated 230 cm, then revised upward to around 240 cm); two-foot approach jump touch approximately 303 cm. The implied difference is roughly 63 cm, but neither measurement has been standardized or independently verified.
 - Treat this only as a preliminary estimate, not a tested vertical-jump result. Retest with a measured standing reach and consistent wall/Vertec-style touch protocol, using the same surface and warm-up.
 - Athletic goal: improve vertical jump to support finishing against taller defenders. Development must remain gradual, age-appropriate and low-volume, with emphasis on takeoff mechanics, landing control, strength foundations and basketball-specific timing—not maximal jump volume.
+
+
+## 2026-12-01 — Club practice update
+- User reports feeling physically good and perceiving improved jump height/hang time (subjective; no measured jump test yet).
+- In three small-sided games (one 3v4, then two 3v3), user reports scoring 2, 5 and 5 points respectively (12 total across the three games). In the second and third games, he reports scoring every point for his team. These are informal practice games, not official statistics.
+- Repeatedly created separation from the first defender. Effective actions included crossover, hesitation/change of pace, eurostep, and a combination fake into a low crossover and left-side attack.
+- User noticed scoring mainly from the left side in these games. Left-side attacking is currently a promising pattern to develop, while keeping both sides balanced.
+- Reverse layup remains a clear technical weakness in this session: 0/2 in a drill and 0/2 in live play, with misses described as too hard/too high or overshooting the rim.
+- Ball-handling observations: left-hand moving dribble improved over repetitions but still had about three losses; twin-twin was less reliable when the right hand had to receive under the left leg (~3 losses vs ~1 in the opposite pattern); behind-the-back self-rating ~5/10 right-to-left and ~6.5/10 left-to-right, not yet game-ready.
+- Continue prioritizing secure handle, reverse touch/release control, finishing decisions against help, and balanced development on both sides.
