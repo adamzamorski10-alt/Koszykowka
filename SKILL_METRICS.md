@@ -153,3 +153,11 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Game actions: successful first-defender separation; crossover, hesitation/change of pace, eurostep, short jump shots in the paint, and a deceptive between-the-legs/crossover sequence into a left-side eurostep. User reports most scoring came from the left side.
 - Reverse layups in live play: 0/2; reported misses too hard/high or overshooting the rim.
 - Key measurement limitation: do not merge these informal game outcomes with official DALK statistics or treat small samples as stable percentages.
+
+
+### 2026-12-01 — Shooting mechanics update (self-report)
+- User reports improved shot mechanics: higher elbow/ball lift and more complete wrist snap/follow-through.
+- Warm-up mid-range: approximately 2/5; both makes reportedly clean through the net without rim contact. Shot creation included between-the-legs into a step-back.
+- Informal small-sided game three-point shooting: approximately 2/4; one described make followed between-the-legs, slight step-back and shot.
+- These are very small, self-reported samples. Track future shooting by exact attempts/makes, location, shot type and whether the shot was contested; prioritize repeatable mechanics over percentage from one session.
+- Right ankle status: no pain reported during full-intensity play; blue elastic tape/wrap currently used. Tape type/application not verified. No objective ankle assessment recorded.
