@@ -122,3 +122,20 @@ For games: minutes and stats if known; describe possessions or situations rather
 2. Develop jump ability progressively through quality takeoff mechanics, controlled landing, age-appropriate strength and small doses of jumps while fresh.
 3. Keep basketball skill transfer central: timing, approach angle, balance, secure gather, release height/touch and finishing away from the shot-blocker's reach matter as much as raw jump height.
 4. Do not add high-volume plyometrics or maximal jumps during the Dec 1–6 match-preparation week. Club/SKS and live-play sessions already contribute substantial jumping load; prioritize freshness for the Dec 6 game.
+
+
+## Updated phase — Dec 1 club practice: attacking separation and finishing decisions
+### New evidence
+- User reports three informal small-sided games: 3v4 (scored 2 points in a 3–2 loss), 3v3 (scored all 5 points in a 5–4 win), and 3v3 (scored all 5 points in a 5–3 win). Reported total: 12 practice-game points; not official stats.
+- Against same-height, relatively dynamic opponents, user repeatedly beat the first defender with crossover and hesitation/change of pace, then scored using eurostep, left-side drives and short jump shots in the paint.
+- Most scoring came from the left side. This is a useful current pattern, not evidence that right-side attack should be neglected.
+- When a second defender stopped the drive around 2–3 m from the rim, user sometimes forced a layup-like attempt. In one game, shot estimate was ~4/7, but exact classification/attempts are approximate.
+- Reverse layup was 0/2 in a drill and 0/2 in live play; misses were too hard/high or overshot the rim.
+- Handle: rhythmic hop-and-dribble had ~1 loss right and ~3 left over 3 court lengths per hand, with left improving over repetitions. Twin-twin had ~1 loss for left hand under right leg and ~3 for right hand under left leg. Behind-the-back self-ratings: 5/10 right-to-left, 6.5/10 left-to-right; not game-ready. Cross-cross felt relatively good.
+### Updated coaching decisions
+1. Keep first-defender separation as a relative strength; maintain crossover and hesitation as primary tools.
+2. Train the read after beating the first defender: identify the help defender before takeoff. Choose a protected finish, balanced short pull-up/floater when open, controlled stop and pass/pivot, or reset. Avoid forced attempts from 2–3 m when the lane is closed.
+3. Give reverse layup a focused technical block: close-range soft touch, controlled wrist/finger release, high/far-side glass target, then gradually add approach speed. Do not chase height or force the ball.
+4. Improve left-hand reception and twin-twin timing; improve right-to-left behind-the-back slowly. Keep behind-the-back out of live play until secure at game speed.
+5. Continue left-side scoring development while preserving balanced right-side options.
+6. No extra jump training this week: Dec 1 club practice already included three small-sided games and jump/landing exposure; protect freshness for Dec 6.
