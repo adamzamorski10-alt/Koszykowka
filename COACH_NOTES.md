@@ -210,3 +210,13 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 5. Continue controlled jump development, but no additional jump volume during this match-preparation week.
 ### Load / recovery
 - Club practice included ball-handling, finishing drills and three small-sided games. Count it as a meaningful/high basketball load. No RPE, duration, fatigue or pain report supplied. Avoid adding extra hard training today.
+
+
+## 2026-12-01 — Shooting mechanics and ankle update
+### Shooting
+- User notices a higher elbow/ball lift and better wrist snap/follow-through. Warm-up mid-range approximately 2/5, both makes clean through the net; informal game 3PT approximately 2/4. Shot creation included between-the-legs into step-back.
+- Positive subjective technical change; do not conclude that shooting is now fixed or that 3PT accuracy is established. Keep the same repeatable sequence: balanced base, comfortable ball path, coordinated legs, elbow/forearm aligned naturally under the ball, full extension and relaxed follow-through. Avoid forcing an artificial elbow angle.
+- Continue practicing the between-the-legs-to-step-back only at controlled speed first, then game pace when balance and shot quality remain stable. Track exact makes/attempts and locations.
+### Ankle
+- User reports no right-ankle pain and ability to play at full intensity; ankle is wrapped/taped with blue elastic tape from a roll. Product type, application and reason are not confirmed.
+- This is reassuring symptom feedback, not proof of full tissue recovery or injury prevention. Monitor during activity and the following day for pain, swelling, instability/giving-way or altered movement. Do not use tape to mask symptoms; stop and involve parent/coach and a qualified clinician if symptoms recur.
