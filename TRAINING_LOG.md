@@ -112,3 +112,27 @@
 - User wants to develop more vertical jump to finish effectively against taller opponents.
 - Coaching note: verify standing reach and approach touch under a consistent protocol before setting a quantitative target. In the meantime, prioritize low-volume, high-quality jump technique, controlled landings and age-appropriate strength; avoid fatigue jumps, maximal-volume plyometrics or adding jump work on top of heavy basketball days.
 - Current status: user reports feeling physically good; no new pain or fatigue was reported in this update.
+
+
+## 2026-12-01 — Club practice: ball handling, finishing drills and 3v3
+### Ball handling / coordination
+- Warm-up included moving forward with light rhythmic hops while dribbling one-handed: 3 court-length repetitions right hand and 3 left hand. Right hand: approximately one ball loss. Left hand: approximately three losses; user noticed control improved by the second/third repetition.
+- Twin-twin / alternating between-the-legs sequence: 2 court lengths. Left hand passing under the right leg was relatively reliable (about one loss); right hand passing under the left leg was less reliable (about three losses), mainly because the left hand did not receive/catch the ball cleanly at first.
+- Behind-the-back moving dribble: user rates right-to-left about 5/10 and left-to-right about 6.5/10. Movement is not yet fast/precise enough to trust in a game; user feels at risk of losing the ball.
+- Cross-cross work: generally felt good. User consciously changed center of gravity during the crossover to improve deception.
+- Overall: left-hand moving control improved within the session, but receiving/catching mechanics and direction-specific coordination remain inconsistent.
+### Finishing drills
+- Passing-line drill (middle receives, passes left, left passes right, right finishes): approximately 4/5 layups made; one rolled out.
+- Two-basket finishing drill: user reports making roughly 15 regular layups/finishes; reverse layups 0/2. Regular finishes were generally soft off the glass and felt controlled, not maximal-speed.
+### Small-sided games
+- Game 1: 3v4, final score 3–2 to opponents. User scored both points for his team, both from drives. One was a jump-shot/short airborne finish from approximately 2–3 m; one was a conventional right-side layup. User reports beating the first defender relatively easily. Reverse layups: 0/2 in live play, with misses either too hard/high off the glass or travelling over the rim.
+- Game 2: 3v3, final score 5–4 to user's team. User scored all 5 team points. Most attacks were from the left side, using teammates/opponents as screening obstacles and eurostep. User estimates approximately 4/7 shot attempts made; misses often came when the second defender stopped the drive and user forced a layup-like attempt from about 2–3 m rather than finding a better option. Opponents were around the user's height and relatively quick/dynamic; some physical contact/fouls occurred.
+- Game 3: 3v3, final score 5–3 to user's team. User scored all 5 team points. Effective actions included a quick crossover into the paint, two jump shots from around the key/paint, hesitation/change of pace (including a brief look toward the rim before accelerating), and a deceptive sequence (fake behind-the-back, between-the-legs transfer, quick low crossover to the left and eurostep finish). Opponents were around the user's height.
+- User noticed he scored mainly from the left side and felt he was jumping higher. No standardized shot chart, total attempts or exact makes were tracked for games 1 and 3.
+### Coaching interpretation
+- Strong positive: user repeatedly beat the first defender and converted that advantage into points against same-height, dynamic opponents. Crossover and hesitation are currently useful creation tools; eurostep and left-side attack produced scoring opportunities.
+- The second defender/help defender is the main decision point: when stopped around 2–3 m from the rim, do not automatically force a layup-like shot. Use a balanced short pull-up/floater only if practiced and open, jump-stop and pivot if appropriate, pass to the teammate, or reset. Read the help defender before leaving the floor.
+- Reverse layup needs focused technique work. Current 0/2 in the drill plus 0/2 live is a signal for practice, but only four attempts; not a stable percentage. Main reported errors are excessive force/height and poor touch/trajectory. Rebuild slowly close to the basket, aiming for a consistent high/soft target on the far side of the glass.
+- Ball handling: do not use behind-the-back in games yet; ratings and ball losses show it is not dependable under pressure. Improve the weak direction with controlled receiving hand position and a lower, more protected transfer. Keep crossover and hesitation as primary game moves because they currently produce separation.
+- Workload: this was a club session with ball-handling, finishing and three small-sided games; count it as a meaningful/high basketball load for the day. Do not add a separate hard jump or conditioning session. No pain or fatigue rating was provided.
+- Data quality: all figures are athlete-reported and approximate. Practice games are not official stats; attempt totals and exact shot classifications are incomplete.
