@@ -182,3 +182,10 @@ Record minutes, points, 2PA/2PM, 3PA/3PM, FTA/FTM, assists, turnovers, rebounds,
 - Reverse layup: 0/2 drill and 0/2 live. Use a small low-intensity close-range touch block in future sessions, but do not add high-volume finishing or jump work before Dec 6.
 - Dec 2 individual-before-club work should remain a short 20–25 min low-fatigue primer at most: press-break/ball protection, a few controlled reverse-touch reps and comfortable shooting. Club practice remains the main load. Skip individual work if tired, sore or in pain.
 - Dec 3 SKS remains the final live decision rehearsal; Dec 4 primer and Dec 5 recovery remain unchanged.
+
+
+### 2026-12-01 — Shooting and ankle addendum
+- User reports improved shooting form: higher elbow/ball lift and better wrist snap/follow-through.
+- Warm-up mid-range approximately 2/5, both makes clean through the net. Informal game three-point shooting approximately 2/4, including a between-the-legs-to-step-back shot. Samples are small; do not extrapolate percentages.
+- Dec 2 individual primer may include a few controlled mid-range and step-back reps only if mechanics stay balanced; do not add large shooting volume before club practice.
+- Right ankle: user reports no pain and full-intensity play while wearing blue elastic tape/wrap. Tape type/application unknown. Continue monitoring for pain, swelling or instability; do not play through symptoms or rely on tape to mask them.
