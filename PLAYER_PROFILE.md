@@ -77,3 +77,11 @@
 - Reverse layup remains a clear technical weakness in this session: 0/2 in a drill and 0/2 in live play, with misses described as too hard/too high or overshooting the rim.
 - Ball-handling observations: left-hand moving dribble improved over repetitions but still had about three losses; twin-twin was less reliable when the right hand had to receive under the left leg (~3 losses vs ~1 in the opposite pattern); behind-the-back self-rating ~5/10 right-to-left and ~6.5/10 left-to-right, not yet game-ready.
 - Continue prioritizing secure handle, reverse touch/release control, finishing decisions against help, and balanced development on both sides.
+
+
+## 2026-12-01 — Shooting mechanics and ankle status update
+- User reports a perceived improvement in shooting mechanics: higher elbow/ball lift and a more complete wrist snap/follow-through at release.
+- In warm-up, mid-range shooting was approximately 2/5; both makes reportedly went cleanly through the net without touching the rim. User used a between-the-legs move into a step-back before shooting.
+- In small-sided game play, user reports 2/4 from three-point range, including a between-the-legs move, slight step-back/separation and shot. Small, informal sample; do not treat as established accuracy.
+- User reports feeling generally well and able to play at full intensity without right-ankle pain. Right ankle is currently wrapped/taped with a blue elastic tape from a roll; exact product, application and purpose are not confirmed.
+- Continue monitoring ankle comfort, stability and swelling. Tape should not be used to mask pain or justify playing through symptoms; if there is recurrent pain, giving-way, swelling or reduced function, stop and involve parent/coach and a qualified clinician.
