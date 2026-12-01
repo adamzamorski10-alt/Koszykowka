@@ -183,3 +183,30 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 - Add a gradual athletic-development strand, but do not increase total workload abruptly—especially during the Dec 6 match-preparation week.
 - Use small doses of technically clean jumps while fresh, with full recovery and quiet, controlled landings; pair with age-appropriate basic strength and ankle/calf/hip stability work. No maximal-volume plyometrics, fatigue jumping, weighted depth jumps or deliberate collisions.
 - First establish a repeatable baseline measurement before setting a numerical jump-height target.
+
+
+## 2026-12-01 — Club practice review: first-step creation and left-side scoring
+### Evidence
+- Moving dribble with light rhythmic hops: 3 court lengths per hand; about one loss right, about three left. Left-hand control improved across repetitions.
+- Twin-twin between-the-legs sequence: 2 court lengths; left hand under right leg about one loss, right hand under left leg about three losses due to insecure left-hand reception.
+- Behind-the-back moving dribble: self-rated 5/10 right-to-left and 6.5/10 left-to-right; user does not yet trust it in games. Cross-cross felt relatively good, with attention to changing center of gravity.
+- Layup line drill: approximately 4/5. Two-basket finishing drill: about 15 regular makes reported, reverse 0/2.
+- Three informal games: 3v4 (user scored 2 points in 3–2 loss), 3v3 (user scored all 5 points in 5–4 win), and 3v3 (user scored all 5 points in 5–3 win). Total reported 12 points. In the last two games, opponents were around user's height; user repeatedly beat the first defender.
+- Effective scoring actions: crossover, hesitation/change of pace, eurostep, short jump shots in the paint, and a deceptive between-the-legs/crossover sequence leading to a left-side eurostep. User noticed most scoring came from the left side.
+- Reverse layup: 0/2 in a drill and 0/2 live. Misses described as too hard/high off the glass or going over the rim.
+- In one 3v3 game, user estimates ~4/7 shots; when the second defender stopped the drive around 2–3 m from the rim, user sometimes forced a layup-like attempt.
+### Interpretation
+- **First-step separation and attacking the first defender are emerging strengths.** Today's repeated success against same-height, dynamic opponents is a useful transfer signal, although it comes from informal 3v3 rather than full 5v5.
+- **The next limitation is help-defense decision-making.** Beating the first defender does not mean the lane is open. If a second defender is set, read the space before takeoff: finish around/away from the defender if a real lane exists; otherwise use a balanced short pull-up/floater only when open and trained, stop under control and pass/pivot, or reset. Do not force a low-quality attempt just because the first defender was beaten.
+- **Left-side scoring is a current pattern, not proof of a permanent side preference.** Continue developing the left-side attack while preserving right-side finishing and two-sided options.
+- **Reverse layup is a clear technical practice target**, but four reported misses across drill/live play are too small a sample to quantify ability. Rebuild release touch and trajectory at close range with low force and a consistent high/soft backboard target; progress to movement only after control is repeatable.
+- **Behind-the-back is not yet game-ready.** Keep it as a low-speed coordination skill; don't use it as a primary live-game move until both directions are secure at game pace. Twin-twin errors point to the receiving/catching hand and timing, not just the dribbling hand.
+- Keep crossover and hesitation as the primary advantage-creation tools for now; they appear more dependable in today's games.
+### Next priorities
+1. Read the second defender and choose finish, short pull-up/floater, pass or reset rather than forcing a layup.
+2. Improve reverse touch/release angle with close-range technique.
+3. Improve left-hand receiving and between-the-legs coordination, plus right-to-left behind-the-back control at low speed.
+4. Maintain left-side attack while deliberately retaining right-side reps.
+5. Continue controlled jump development, but no additional jump volume during this match-preparation week.
+### Load / recovery
+- Club practice included ball-handling, finishing drills and three small-sided games. Count it as a meaningful/high basketball load. No RPE, duration, fatigue or pain report supplied. Avoid adding extra hard training today.
