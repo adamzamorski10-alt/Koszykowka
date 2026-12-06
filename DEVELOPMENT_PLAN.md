@@ -145,3 +145,12 @@ For games: minutes and stats if known; describe possessions or situations rather
 - Shooting: user reports improved elbow/ball lift and wrist snap. Warm-up mid-range ~2/5 (both makes clean through the net); informal game 3PT ~2/4, including a between-the-legs-to-step-back shot. These small samples are encouraging but not enough to establish a new accuracy baseline.
 - Continue building a repeatable shooting motion and gradually transfer the between-the-legs/step-back into game-speed reps without sacrificing balance or shot quality. Record exact makes/attempts, spot and shot type.
 - Ankle: user reports no right-ankle pain and full-intensity participation while using blue elastic tape/wrap. Exact tape and application unknown. Monitor symptoms and next-day response; do not treat taping as clearance or protection against all injury.
+
+## Update — 2026-12-02 practice evidence
+1. Keep secure ball advancement and pocket dribble as a current strength to consolidate under pressure.
+2. Prioritize left-hand receiving/control on right-to-left transfers (between-the-legs and behind-the-back); keep repetitions controlled and technically clean rather than increasing speed prematurely.
+3. Diversify the PG attack decision tree. Reduce predictability from repeated right-side drive → left eurostep by rehearsing defender-retreat pull-up, open-lane finish, help-side stop/pivot/pass and reset decisions.
+4. Continue developing playmaking/organization: early scan after crossing half court, communicate, identify the help defender and make the simple pass that creates an advantage.
+5. Keep drive-to-high-jump-shot as a selective option, not a forced fallback; step-back remains secondary until balance, arc and repeatability improve.
+6. No extra high-volume skill or jump work immediately before the Dec 6 competition; prioritize freshness and team practice/taper.
+
