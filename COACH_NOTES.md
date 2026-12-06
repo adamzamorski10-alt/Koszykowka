@@ -233,3 +233,27 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 4. Shooting: the 5/7 high jump-shot estimate is encouraging but unverified; the 0/2 step-back suggests current step-back range/trajectory/balance needs calibration. Do not add volume just to chase makes.
 5. Continue developing PG organization and passing reads; gather official game/video evidence before making strong conclusions.
 - The 15/23 total shot/layup estimate is not a valid clean FG% because five attempts were reportedly disrupted by shooting fouls. Record the estimate with this caveat only.
+## 2026-12-06 — Postgame coaching review vs Dijo Polkąty
+### What went well
+- Full-court pressure and traps did not prevent the user from advancing the ball effectively. Compact crossovers, low dribbles and behind-the-back were useful as transport tools.
+- 5 rebounds in 30:41, including 2 offensive, is a meaningful contribution for a PG.
+- 2 assists led Szóstka and tied for the game-high; user was involved in creating teammates' scores.
+- Team defense held the opponent to 51 points, well below the approximate 80–90 average reported by the user (unverified).
+
+### Main problems
+1. Seven individual turnovers. The play-by-play appears to classify several as bad passes or traveling, not simply ball-handling losses. Review decision timing, passing windows, pivots and footwork rather than adding only more dribbling drills.
+2. Limited offensive aggression after beating the first defender. The user sometimes passed automatically when a second defender appeared. Teach a clear read: if help is late or the angle is open, finish under control; if help commits, pass early to the open teammate; if the lane is closed and the pull-up is trained/open, stop balanced; otherwise reset.
+3. Low off-ball activity. After passing, relocate, cut or create a new passing angle instead of watching the ball.
+4. Shooting/finishing feel was poor; user reports the ball slipping in his hands. Do not overreact to 1/4 2PT and 0/2 FT in one game; monitor grip/ball condition and repeatability in practice.
+
+### Team context
+- Szóstka: 34 turnovers, 5 offensive rebounds, 4 assists, 0/6 from three and 5/14 FT.
+- Dijo: 12 turnovers, 19 offensive rebounds, 10 assists, 5/12 from three.
+- The defense limited scoring, but turnovers and opponent second chances created a large possession disadvantage.
+
+### Next coaching priorities
+- Highest: reduce avoidable turnovers by improving pass selection, early scanning, pivot/footwork and decision speed.
+- Next: develop decisive second-defender reads without forcing contact or reckless layups.
+- Next: purposeful movement after passing and better spacing as a PG.
+- Maintain press-break confidence and rebounding habits.
+- Shooting: short, high-quality mechanics and touch work; no large-volume reaction to one game.
