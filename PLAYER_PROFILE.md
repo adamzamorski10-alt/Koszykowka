@@ -85,3 +85,12 @@
 - In small-sided game play, user reports 2/4 from three-point range, including a between-the-legs move, slight step-back/separation and shot. Small, informal sample; do not treat as established accuracy.
 - User reports feeling generally well and able to play at full intensity without right-ankle pain. Right ankle is currently wrapped/taped with a blue elastic tape from a roll; exact product, application and purpose are not confirmed.
 - Continue monitoring ankle comfort, stability and swelling. Tape should not be used to mask pain or justify playing through symptoms; if there is recurrent pain, giving-way, swelling or reduced function, stop and involve parent/coach and a qualified clinician.
+
+## 2026-12-02 — 5v5 practice update
+- User reports strong ball advancement against a physical on-ball defender, with pocket dribble helping protect the ball from reach-ins. Moving handle remains less secure on left-hand receptions, especially right-to-left between-the-legs and behind-the-back transfers.
+- In small-court 5v5, user estimates 4–5 assists and reports increasingly organizing teammates after crossing half court; two passes were especially good. This is positive early evidence of developing PG playmaking, not an official stat line.
+- Defense self-rated ~8/10 with one block. Estimated 4–5 assists and strong ball advancement suggest a more complete PG contribution than scoring alone.
+- Main offensive pattern to diversify: right-side attack into leftward eurostep is becoming predictable. Develop a genuine read-based package: attack closeout/lead foot, pull-up if defender retreats and space is available, finish if help angle allows, or stop/pivot/pass when help closes.
+- Shooting: drive into high jump shot estimated ~5/7; twin step-back 0/2 in live play and tended to be too strong/flat. Do not treat either small sample as a stable shooting percentage.
+- Training-game overall estimate was ~15/23 for shots/layups, but five failed attempts were reportedly shooting-foul situations; do not record this as a clean field-goal percentage.
+
