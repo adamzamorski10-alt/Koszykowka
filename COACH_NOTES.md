@@ -220,3 +220,16 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 ### Ankle
 - User reports no right-ankle pain and ability to play at full intensity; ankle is wrapped/taped with blue elastic tape from a roll. Product type, application and reason are not confirmed.
 - This is reassuring symptom feedback, not proof of full tissue recovery or injury prevention. Monitor during activity and the following day for pain, swelling, instability/giving-way or altered movement. Do not use tape to mask symptoms; stop and involve parent/coach and a qualified clinician if symptoms recur.
+
+## 2026-12-02 — Coaching review
+### Positive signals
+- Pocket dribble transferred into live play and helped protect the ball against a physical defender's reach-ins. This is more valuable right now than adding more low-reliability dribble tricks.
+- Ball advancement was strong; user reports 4–5 assists and increasing attempts to organize teammates, with two particularly good passes. Defense was self-rated 8/10 with one block.
+- Drive-to-high-jump-shot was estimated 5/7 in live play, suggesting a useful intermediate scoring option when the rim is protected or the defender retreats.
+### Priorities / corrections
+1. Diversify the attack pattern. Repeated right-side drive → left eurostep is becoming predictable. Make the move a read, not a preselected action: if the defender retreats, use a balanced pull-up; if the lane is open, finish; if help commits, stop/pivot/pass or reset.
+2. Maintain pocket dribble and improve left-hand reception. The majority of between-the-legs and behind-the-back errors were right-to-left transfers, indicating the receiving hand/control is the current bottleneck.
+3. Behind-the-back: keep the forward-push-and-accelerate variation as a situational ball-advancement tool when secure. Do not yet rely on it for tight live-play combinations or finishing creation; the moving drill remains inconsistent.
+4. Shooting: the 5/7 high jump-shot estimate is encouraging but unverified; the 0/2 step-back suggests current step-back range/trajectory/balance needs calibration. Do not add volume just to chase makes.
+5. Continue developing PG organization and passing reads; gather official game/video evidence before making strong conclusions.
+- The 15/23 total shot/layup estimate is not a valid clean FG% because five attempts were reportedly disrupted by shooting fouls. Record the estimate with this caveat only.
