@@ -168,3 +168,10 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Live 5v5: drive into high jump shot estimated 5/7; twin step-back 0/2. User estimates 15/23 overall shots/layups but five failed attempts were reportedly shooting-foul situations, so no clean FG% can be calculated from this report.
 - Playmaking: estimated 4–5 assists, including two especially good passes. Defense self-rating ~8/10; one block.
 - Data quality: all values are user estimates from an informal small-court game, not official box-score statistics or standardized tests. Keep separate from official DALK statistics.
+## 2026-12-06 — Official game metrics vs Dijo Polkąty
+- Official individual line: 30:41, 2 PTS, 1/4 2PT, 0 3PT attempts, 0/2 FT, 5 REB (3 DEF, 2 OFF), 2 AST, 7 TO, 3 PF, EFF -3.
+- Playmaking: 2 AST; team-high for Szóstka and tied for game-high. Positive evidence of contribution as a PG despite low personal scoring.
+- Rebounding: 5 REB in 30:41, including 2 offensive; positive contribution for a guard.
+- Ball security: user reports successful full-court advancement and no losses from his main advancement moves. Official 7 TO remains a major issue. Play-by-play descriptions appear to point toward bad passes and traveling more than dribble losses, but recording quality is uncertain.
+- Finishing/shooting: 1/4 2PT, 0/2 FT, no 3PT attempts. One game only; do not use as a stable shooting estimate. User reports ball slipping in hands, which may have affected feel.
+- Development tracking from next game: classify each turnover (bad pass/read, travel/pivot, dribble loss/contact, offensive foul/other); record help-defense reads (finish, pull-up, pass, reset); track off-ball relocations and catch-ready shooting opportunities.
