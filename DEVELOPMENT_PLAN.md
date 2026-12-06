@@ -153,4 +153,13 @@ For games: minutes and stats if known; describe possessions or situations rather
 4. Continue developing playmaking/organization: early scan after crossing half court, communicate, identify the help defender and make the simple pass that creates an advantage.
 5. Keep drive-to-high-jump-shot as a selective option, not a forced fallback; step-back remains secondary until balance, arc and repeatability improve.
 6. No extra high-volume skill or jump work immediately before the Dec 6 competition; prioritize freshness and team practice/taper.
+## Postgame adjustment — 2026-12-06
+Following the DALK game vs Dijo Polkąty, adjust priorities based on the official box score and user report.
 
+1. **Turnover reduction / PG decisions (top priority):** 7 individual turnovers. Play-by-play labels suggest bad passes and traveling may be more common than dribble losses, although the log may be imperfect. Train scanning before the catch, passing before the window closes, strong legal pivots, balanced stops and simple outlet decisions. In the next game, classify turnovers by cause rather than recording only the total.
+2. **Second-defender decision-making:** after beating the first defender, do not automatically drive into a set rim protector, but also do not automatically pass. Read the help: open angle = controlled finish; help commits = early kick-out; open balanced short shot = take it; closed lane = pivot/reset and keep possession.
+3. **Off-ball activity:** after every pass, relocate, cut, screen or create a new passing lane. Track purposeful off-ball actions during 5v5.
+4. **Finishing confidence:** gradually practice controlled finishes against a guided contest, with protected ball position and balanced gathers. No dangerous collision-seeking or forcing contact against bigger players.
+5. **Shooting feel:** user reports ball slipping in hands. Check ball condition/hand dryness and use a short close-range rhythm block to restore feel; don't infer a lasting decline from one low-volume game.
+6. **Keep current strengths:** full-court ball advancement under pressure, compact ball protection and rebounding (5 REB in this game) are positive. Maintain them without adding unnecessary high-volume dribbling.
+- Review next game for turnover types, help-defense reads, off-ball relocations, shot quality and rebound positioning. One-game stats are not a stable ability estimate.
