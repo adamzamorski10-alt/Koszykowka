@@ -161,3 +161,10 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Informal small-sided game three-point shooting: approximately 2/4; one described make followed between-the-legs, slight step-back and shot.
 - These are very small, self-reported samples. Track future shooting by exact attempts/makes, location, shot type and whether the shot was contested; prioritize repeatable mechanics over percentage from one session.
 - Right ankle status: no pain reported during full-intensity play; blue elastic tape/wrap currently used. Tape type/application not verified. No objective ankle assessment recorded.
+
+## 2026-12-02 — Additional practice observations (informal)
+- Moving dribble confidence: right 7.5/10, left 5–6/10 during hop-and-dribble. Between-the-legs 2/20 losses, mainly right-to-left due to left-hand reception. Moving crossover ~7/10. Moving behind-the-back 3/20 failures, mainly right-to-left; not yet consistently game-ready.
+- Shooting warm-up: twin step-back 5/10; self-rated technique 7/10 and speed 6.5/10. Back-to-basket/behind-the-back turn-and-shoot 4/10; shot quality self-rated 7/10 but inconsistent.
+- Live 5v5: drive into high jump shot estimated 5/7; twin step-back 0/2. User estimates 15/23 overall shots/layups but five failed attempts were reportedly shooting-foul situations, so no clean FG% can be calculated from this report.
+- Playmaking: estimated 4–5 assists, including two especially good passes. Defense self-rating ~8/10; one block.
+- Data quality: all values are user estimates from an informal small-court game, not official box-score statistics or standardized tests. Keep separate from official DALK statistics.
