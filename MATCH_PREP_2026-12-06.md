@@ -204,4 +204,32 @@ Record minutes, points, 2PA/2PM, 3PA/3PM, FTA/FTM, assists, turnovers, rebounds,
 - Keep the eurostep as one option among several; avoid predictable repetition.
 - Take the open balanced shot; do not force the step-back if the release is flat or off-balance.
 - Continue to communicate and organize teammates as a PG; a good pass is a successful possession.
+## Postgame review — 2026-12-06 vs Dijo Polkąty Maximus Kąty Wrocławskie
+### Final result and team context
+- UKS Szóstka Wrocław 25 — 51 Dijo Polkąty Maximus Kąty Wrocławskie.
+- User reports Dijo usually scored around 80–90 points; this is approximate and unverified, but 51 points indicates a strong defensive effort by Szóstka.
+- Szóstka team totals: 10/25 2PT (40%), 0/6 3PT, 5/14 FT (35.7%), 42 rebounds (5 offensive), 4 assists, 34 turnovers, 5 blocks, 5 steals.
+- Dijo team totals: 15/54 2PT (27.8%), 5/12 3PT (41.7%), 6/20 FT (30%), 41 rebounds (19 offensive), 10 assists, 12 turnovers, 2 blocks, 15 steals.
+- Main team issue: 34 turnovers and allowing 19 offensive rebounds. Defensive work held the opponent to 51, but Szóstka gave away many possessions and struggled to convert its own chances.
 
+### User's official box score (#11)
+- 30:41 minutes; 2 points; 1/4 2PT; 0 3PT attempts; 0/2 FT; 5 rebounds (3 DEF, 2 OFF); 2 assists; 0 blocks; 0 steals; 7 turnovers; 3 fouls; EFF -3.
+- The 2 assists were the highest on Szóstka and tied for the highest individual total in the game (2).
+- Five rebounds in a guard role were a positive contribution.
+- Seven turnovers are the main individual statistical issue. The play-by-play appears to label several as bad passes and traveling rather than ball-handling losses; treat this as a clue only because the play-by-play may not be fully accurate.
+
+### Tactical review
+- Press break: positive. User reports advancing the ball well against full-court pressure and double teams, using low crossovers and behind-the-back without losing the ball on those moves. This is progress relative to the pregame concern about traps.
+- Ball handling vs decision-making: separate these. The next step is not simply more dribble moves; focus on early scanning, passing windows, pivot footwork and deciding before pressure fully closes.
+- Help defense: user reports passing too often when a second defender was waiting. Improve the read rather than forcing contact: finish if there is a real angle, pass early when help commits, take a balanced open short shot only when trained and available, or stop/pivot/reset if the lane is closed.
+- Off-ball: user reports not moving enough. After passing, relocate, cut or create a new passing angle; do not remain static.
+- Shooting/finishing: user reports the ball slipping in his hands and poor shooting feel. Official line was 1/4 2PT, 0/2 FT and no 3PT attempts. This is a small sample, not evidence of permanent regression. Check grip/ball condition and rebuild touch with short quality work.
+- Defense self-rating ~7/10; occasional loss of assignment. Keep communication and check shoulders/ball-man awareness.
+- Do not judge the user's whole performance only by 2 points: 2 assists, 5 rebounds, 30:41 minutes and effective press advancement matter. At the same time, 7 turnovers require focused work.
+
+### Next development focus
+1. Reduce avoidable turnovers through passing decisions, pivots and footwork.
+2. Make decisive, read-based choices against the second defender.
+3. Increase purposeful off-ball movement after passing.
+4. Maintain press-break confidence, ball protection and rebounding.
+5. Rebuild reliable shooting feel with short, high-quality repetitions; no overreaction to one game.
