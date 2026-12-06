@@ -189,3 +189,19 @@ Record minutes, points, 2PA/2PM, 3PA/3PM, FTA/FTM, assists, turnovers, rebounds,
 - Warm-up mid-range approximately 2/5, both makes clean through the net. Informal game three-point shooting approximately 2/4, including a between-the-legs-to-step-back shot. Samples are small; do not extrapolate percentages.
 - Dec 2 individual primer may include a few controlled mid-range and step-back reps only if mechanics stay balanced; do not add large shooting volume before club practice.
 - Right ankle: user reports no pain and full-intensity play while wearing blue elastic tape/wrap. Tape type/application unknown. Continue monitoring for pain, swelling or instability; do not play through symptoms or rely on tape to mask them.
+
+## 2026-12-02 — Latest preparation practice evidence
+- Small-court 5v5 against a physical defender: user reports very good ball advancement; pocket dribble helped protect the ball. This supports using compact protected dribbles and not overcomplicating the press break.
+- User estimates 4–5 assists (two particularly good), is beginning to organize teammates after crossing half court, and self-rates defense ~8/10 with one block. Treat as informal estimates, not official stats.
+- Drive into high jump shot estimated ~5/7; this can be a selective counter when the defender retreats or the paint is crowded. Twin step-back was 0/2 live and tended to be too strong/flat, so do not force it in the game.
+- Repeated right-side drive into leftward eurostep was becoming predictable. In the game, read the defender and help: open lane = finish; defender backs off = balanced pull-up if in range; help closes = stop/pivot/pass or reset. Do not preselect eurostep on every drive.
+- Behind-the-back was useful as a forward ball-advancement action but remains inconsistent as a live-play creation move. Use only when the receiving lane is clear and control is secure.
+- The user's overall estimate of 15/23 shots/layups is not a clean field-goal percentage because five attempts were reportedly shooting-foul situations. Do not use this as a reliable accuracy baseline.
+
+### Updated game-day cues
+- Use pocket dribble and body positioning to protect the ball against reach-ins.
+- After beating the first defender, scan the help defender before committing to a finish.
+- Keep the eurostep as one option among several; avoid predictable repetition.
+- Take the open balanced shot; do not force the step-back if the release is flat or off-balance.
+- Continue to communicate and organize teammates as a PG; a good pass is a successful possession.
+
