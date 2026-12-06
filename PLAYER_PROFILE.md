@@ -93,4 +93,14 @@
 - Main offensive pattern to diversify: right-side attack into leftward eurostep is becoming predictable. Develop a genuine read-based package: attack closeout/lead foot, pull-up if defender retreats and space is available, finish if help angle allows, or stop/pivot/pass when help closes.
 - Shooting: drive into high jump shot estimated ~5/7; twin step-back 0/2 in live play and tended to be too strong/flat. Do not treat either small sample as a stable shooting percentage.
 - Training-game overall estimate was ~15/23 for shots/layups, but five failed attempts were reportedly shooting-foul situations; do not record this as a clean field-goal percentage.
-
+## 2026-12-06 — DALK game vs Dijo Polkąty Maximus Kąty Wrocławskie
+- Official box score: 30:41 played, 2 PTS, 1/4 2PT (25%), 0 3PT attempts, 0/2 FT, 5 REB (3 defensive, 2 offensive), 2 AST, 0 STL, 0 BLK, 7 TO, 3 PF, EFF -3.
+- The 2 assists were the highest on UKS Szóstka (team total 4) and tied for the highest individual assist total across both teams (2).
+- User reports handling aggressive full-court pressure and double teams well after warming up, using compact crossovers, low dribbles and behind-the-back advancement; no turnovers directly attributed by the user to these moves.
+- Important distinction: play-by-play labels several of the user's turnovers as bad passes or traveling rather than lost dribbles. The play-by-play may be imperfect, so treat this as a diagnostic clue, not definitive coding.
+- User reports 5 rebounds despite not playing as a dedicated interior player, and limited off-ball movement.
+- Offensive concern: hesitancy to finish when a second defender/help defender is present; often passed instead of committing to a controlled finish or making an earlier kick-out.
+- User reports poor shooting feel due to the ball slipping in his hands; do not infer a permanent shooting regression from this one game.
+- Team result: UKS Szóstka 25, Dijo Polkąty 51. Opponent reportedly usually scores around 80–90; this is user-supplied approximate context, not independently verified.
+- Current development emphasis after this game: improve passing/decision quality and footwork under pressure; read the second defender and choose a decisive finish, pull-up only when balanced/open, or early pass; increase purposeful off-ball relocation. Maintain the positive press-break and rebounding contributions.
+- Small single-game sample; use official box score as primary stats and treat user narrative/play-by-play as context with possible recording errors.
