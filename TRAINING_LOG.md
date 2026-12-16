@@ -170,3 +170,21 @@
 - Team interpretation: defense limited Dijo to 51 points (user reports their usual scoring is approximately 80–90, unverified), but 34 team turnovers and 19 opponent offensive rebounds gave Dijo many extra possessions. Szóstka's 0/6 from three and 5/14 FT also limited scoring.
 - Coaching takeaway: retain confidence in press-break/ball protection; shift the next skill emphasis toward pass selection and execution, legal pivot/footwork, early reads against help, controlled finishing options and purposeful off-ball movement. Do not equate low scoring in this one game with lack of offensive ability.
 - Data quality: official box score is the primary statistical source; narrative and play-by-play are user-provided and may contain errors. Single-game sample.
+
+
+## 2026-12-14 — Individual shooting + 1v1
+- Free throws: user reports approximately 16/20 (80%) after spending some time practicing. The result followed a period of shooting rather than being measured immediately after a short warm-up; exact routine and attempt sequence are unknown.
+- Interpretation: encouraging session result, but it may reflect accumulated warm-up, improved rhythm/feel or temporary adjustment. It is not yet a reliable fresh-session or game baseline.
+- 1v1: user reports a moderate/uneven session overall, but was reasonably successful driving to the basket. No exact attempts, makes or defensive context supplied.
+- Coaching takeaway: next time, measure a standardized set of 20 free throws after a brief consistent warm-up and before extended shooting. Compare across multiple sessions; do not infer a stable 80% level from this one set.
+
+## 2026-12-15 — Club practice: passing, drives, ball handling and game play
+- Station drills: drives rated approximately 7/10; passing rated approximately 6.5/10 (user self-assessment).
+- In subsequent game play, user reports effective ball advancement across half court and good point-guard organization. Scoring/finishing was mainly through drives rather than perimeter shots.
+- Driving/finishing: approximately 4/5 successful finishes/actions reported; these were mostly direct, quick drives after getting ahead of the defender, not complex finishing moves. Treat as a small, informal sample; exact game format and contest level not specified.
+- Ball handling: self-rated approximately 7/10 and felt somewhat improved. User frequently used a moving behind-the-back transfer: a fake/lean toward the left followed by a behind-the-back transfer while moving to the right. This appeared useful for changing direction and advancing, rather than a stationary trick.
+- Repeated stationary under-leg dribble into behind-the-back combination initially felt inconsistent, then improved. Occasional errors came from an imperfect bounce and insecure reception with the left hand.
+- Coaching interpretation: promising progress in simple first-step separation, moving ball control and PG ball advancement. The direct drive after gaining a step is currently more reliable than forcing elaborate combinations. Behind-the-back in motion may become a useful situational change-of-direction/transport tool, but should remain secondary to crossover and hesitation until reception and control are repeatable at game speed.
+- Priorities: improve left-hand reception after behind-the-back, keep the transfer low and close to the body, accelerate only after securing control, and continue scanning the floor while advancing. Maintain passing accuracy and decision quality; station self-ratings are not objective passing benchmarks.
+- Shooting was limited during the game; no reliable shooting sample was reported. Do not interpret low shot volume as a shooting decline.
+- Workload, RPE, fatigue and ankle response were not reported.
