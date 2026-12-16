@@ -175,3 +175,9 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Ball security: user reports successful full-court advancement and no losses from his main advancement moves. Official 7 TO remains a major issue. Play-by-play descriptions appear to point toward bad passes and traveling more than dribble losses, but recording quality is uncertain.
 - Finishing/shooting: 1/4 2PT, 0/2 FT, no 3PT attempts. One game only; do not use as a stable shooting estimate. User reports ball slipping in hands, which may have affected feel.
 - Development tracking from next game: classify each turnover (bad pass/read, travel/pivot, dribble loss/contact, offensive foul/other); record help-defense reads (finish, pull-up, pass, reset); track off-ball relocations and catch-ready shooting opportunities.
+
+### 2026-12-14 — Free-throw practice (non-standardized)
+- User reports approximately 16/20 (80%) after an extended period of shooting/practice.
+- This was not measured immediately after a brief standardized warm-up; accumulated rhythm and practice may have influenced the result.
+- Record as a session result only, not as the current free-throw baseline.
+- Next comparable check: 20 attempts after the same brief warm-up and before extended shooting, repeated on multiple days.
