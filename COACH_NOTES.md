@@ -257,3 +257,19 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 - Next: purposeful movement after passing and better spacing as a PG.
 - Maintain press-break confidence and rebounding habits.
 - Shooting: short, high-quality mechanics and touch work; no large-volume reaction to one game.
+
+
+## 2026-12-16 — Review of Dec 14-15 training
+### Positive signals
+- Free throws reached an estimated 16/20 after an extended period of practice on Dec 14. This is encouraging but likely includes warm-up/rhythm effects; it is not yet a standardized fresh-session baseline.
+- Dec 15 club practice showed useful drive effectiveness (about 4/5 reported actions/finishes) through simple acceleration after gaining a step, rather than relying on complex moves.
+- User reports improving moving ball handling and a behind-the-back transfer used dynamically to change direction while advancing. This is a more functional use than a stationary combination, provided the left-hand reception is secure.
+- Ball advancement and point-guard organization were positive during game play.
+
+### Current coaching priorities
+1. **Keep the simple advantage:** prioritize crossover/hesitation or a direct change of pace, then accelerate into the space created. Do not add extra moves after already beating the defender.
+2. **Behind-the-back reception:** improve the bounce path and left-hand catch/secure control. Keep the ball low and close; use it in live play only when the transfer is clean and the floor is scanned.
+3. **PG decisions and passing:** retain the focus on scanning early, passing before help fully closes, and moving after the pass. Station ratings of 6.5/10 are subjective; assess passing through accuracy and decision quality in game-like reps.
+4. **Free throws:** repeat a standardized 20-shot test after a brief consistent warm-up and before extended shooting. Compare across multiple days before updating the baseline.
+5. **Shooting:** no conclusion can be drawn from limited perimeter attempts on Dec 15. Maintain a small, quality shooting dose rather than chasing volume.
+6. **Match preparation:** with the Dec 19 game approaching, prioritize freshness and confidence. Avoid adding a hard extra session or large plyometric/contact volume; adapt to club schedule, fatigue and ankle symptoms.
