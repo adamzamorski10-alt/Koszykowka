@@ -104,3 +104,11 @@
 - Team result: UKS Szóstka 25, Dijo Polkąty 51. Opponent reportedly usually scores around 80–90; this is user-supplied approximate context, not independently verified.
 - Current development emphasis after this game: improve passing/decision quality and footwork under pressure; read the second defender and choose a decisive finish, pull-up only when balanced/open, or early pass; increase purposeful off-ball relocation. Maintain the positive press-break and rebounding contributions.
 - Small single-game sample; use official box score as primary stats and treat user narrative/play-by-play as context with possible recording errors.
+
+## 2026-12-19 — Latest official game evidence
+- DALK vs B-Ball Dzierżoniów: 33:47, 4 PTS, 1/10 2PT, 0 3PT attempts, 2/12 FT, 5 REB, 3 AST, 7 TO, 2 PF.
+- User reports repeated heavy contact/fouls on drives and difficulty finishing after beating the first defender. His own technical observation is that the gather/jump step began too early, creating excessive forward momentum.
+- User reports reduced jumping confidence because the shoes had poor traction; this is a footwear/context observation, not a verified change in jump ability.
+- Positive PG evidence: 3 assists, 5 rebounds and second-highest minutes in the game (33:47, user-reported summary ranking).
+- Current emphasis: free-throw routine, balanced finishing timing after separation, controlled contact progression, second-defender reads and turnover-cause classification. Preserve playmaking and first-defender separation.
+- Single-game evidence; official box score is primary for statistics, user narrative supplies contact/footwear context.
