@@ -273,3 +273,21 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 4. **Free throws:** repeat a standardized 20-shot test after a brief consistent warm-up and before extended shooting. Compare across multiple days before updating the baseline.
 5. **Shooting:** no conclusion can be drawn from limited perimeter attempts on Dec 15. Maintain a small, quality shooting dose rather than chasing volume.
 6. **Match preparation:** with the Dec 19 game approaching, prioritize freshness and confidence. Avoid adding a hard extra session or large plyometric/contact volume; adapt to club schedule, fatigue and ankle symptoms.
+
+## 2026-12-19 — Postgame review vs B-Ball Dzierżoniów
+### What the evidence says
+- Official line: 33:47, 4 PTS, 1/10 2PT, 0 3PT attempts, 2/12 FT, 5 REB, 3 AST, 7 TO, 2 PF, EFF -14.
+- The user reports a very physical opponent and repeated fouls/heavy contact on drives. The 12 FT attempts are consistent with significant foul-line involvement, but the supplied data cannot identify exactly which missed field goals were caused by fouls. Keep the official percentages visible, but do not interpret 1/10 as nine ordinary uncontested misses.
+- Three assists and five rebounds in 33:47 are meaningful contributions for a PG. Seven turnovers and 2/12 FT are the clearest statistical improvement areas.
+- User reports beating the first defender reasonably often but struggling after the help/contact arrived. His key technical observation is that he started the layup/jump step too early, carrying excessive forward momentum and initiating the finish before getting close enough to the rim.
+- User also reports being hesitant to jump because of poor shoe traction. This may have affected confidence and takeoff, but it is not evidence of reduced physical jump ability. Check footwear/court grip before the next game; do not compensate with harder or riskier takeoffs.
+### Coaching decisions
+1. **Finishing timing and approach (top skill priority):** train the approach so the player stays balanced and under control after beating the first defender. Avoid committing to the gather/takeoff too early. Use an appropriate final-step rhythm and initiate the finish closer to the basket when the lane allows; do not overstride or delay so long that balance is lost.
+2. **Finishing through controlled contact:** progress from clean finishes to light, predictable, legal contact and then a guided live contest. Keep the ball protected on the far side, gather securely, maintain a stable trunk and choose a release angle away from the defender. No deliberate hard collisions, collision-seeking, or jumping into defenders.
+3. **Read the second defender:** after separation, decide early: finish if the angle is available; pass/kick out if help commits; use a balanced short shot only when genuinely open and practiced; otherwise stop under control, pivot and reset. Do not equate every drive with a required layup.
+4. **Free throws (high priority):** 2/12 in this game needs attention. Use a consistent pre-shot routine and short focused sets with full reset between attempts. Repeat a standardized 20-shot check after the same brief warm-up and before extended shooting across several sessions. Do not chase high-volume tired repetitions or treat one game as a permanent baseline.
+5. **Turnover review:** classify future turnovers as bad pass/read, travel/pivot/footwork, dribble loss/contact, offensive foul or other. Seven turnovers remain important even though the game was physical; identify the preventable subset before prescribing more ball-handling drills.
+6. **Keep the positives:** 3 AST, 5 REB and 33:47 of court time support continued development as a PG. Preserve first-defender separation and playmaking while improving what happens after the advantage is created.
+### Data and recovery notes
+- User-reported contact and footwear context are not independently verified. The play-by-play lists Gustaw Nieciąg (#34), but the supplied box score omits him; the event log is incomplete for reconstructing his full line.
+- No RPE, sleep, pain or next-day recovery information was supplied. Do not prescribe an additional hard contact or jump session immediately after this game. Check for soreness and ankle/foot symptoms, and prioritize recovery.
