@@ -181,3 +181,13 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - This was not measured immediately after a brief standardized warm-up; accumulated rhythm and practice may have influenced the result.
 - Record as a session result only, not as the current free-throw baseline.
 - Next comparable check: 20 attempts after the same brief warm-up and before extended shooting, repeated on multiple days.
+
+### 2026-12-19 — Official DALK game metrics vs B-Ball Dzierżoniów
+- Official individual line: 33:47, 4 PTS, 1/10 2PT (10%), 0 3PT attempts, 2/12 FT (16.7%), 5 REB (4 DEF, 1 OFF), 3 AST, 7 TO, 2 PF, EFF -14.
+- Summary ranking (user-reported): second in minutes across both teams (33:47; leader 40:00); 3 AST tied for second place.
+- Finishing interpretation: user reports that drives were repeatedly met with fouls/heavy contact. The 12 FT attempts support substantial foul-line involvement, but the box score does not identify which 2PT misses were foul-caused. Keep the 1/10 figure as the official recorded result while retaining the contact caveat; do not treat it as a clean uncontested finishing percentage.
+- User reports starting the layup/jump step too early and carrying too much forward momentum, rather than beginning the finishing action closer to the rim. This is a technical hypothesis to test in controlled reps, not a verified diagnosis.
+- User reports reduced confidence in jumping because the shoes had poor traction. No objective jump-height comparison was made; do not record this as a physical decline.
+- Free throws: 2/12 in the game. This is a high-priority game-performance signal, but one game is too small to establish a stable FT percentage. Compare cautiously with the non-standardized 16/20 practice result from Dec 14.
+- Playmaking/rebounding: 3 AST and 5 REB are positive PG contributions; 7 TO remains a major issue. Turnover causes were not classified in the supplied summary.
+- Data note: play-by-play includes Gustaw Nieciąg (#34), omitted from the supplied box-score player list. His event log includes a made 2PT basket and assists; do not infer a complete individual stat line.
