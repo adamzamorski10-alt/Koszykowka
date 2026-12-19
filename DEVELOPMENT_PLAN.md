@@ -163,3 +163,21 @@ Following the DALK game vs Dijo Polkąty, adjust priorities based on the officia
 5. **Shooting feel:** user reports ball slipping in hands. Check ball condition/hand dryness and use a short close-range rhythm block to restore feel; don't infer a lasting decline from one low-volume game.
 6. **Keep current strengths:** full-court ball advancement under pressure, compact ball protection and rebounding (5 REB in this game) are positive. Maintain them without adding unnecessary high-volume dribbling.
 - Review next game for turnover types, help-defense reads, off-ball relocations, shot quality and rebound positioning. One-game stats are not a stable ability estimate.
+
+## Postgame adjustment — 2026-12-19 vs B-Ball Dzierżoniów
+### New evidence
+- Official line: 33:47, 4 PTS, 1/10 2PT, 0 3PT attempts, 2/12 FT, 5 REB, 3 AST, 7 TO, 2 PF.
+- User reports repeated heavy contact/fouls on drives against a very physical opponent. The 12 FT attempts support substantial foul-line involvement, but the data does not identify the exact number of foul-caused field-goal misses.
+- User reports beating the first defender but struggling to finish or decide when help/contact arrived. He noticed initiating the layup/jump step too early and carrying too much forward momentum.
+- User reports poor shoe traction made him hesitant to jump. Treat this as a footwear/confidence factor to check, not as evidence of lost jump ability.
+- Three assists and five rebounds are positive contributions in a difficult game; seven turnovers and 2/12 FT are important improvement signals.
+### Updated priority order
+1. **Free throws:** establish a consistent routine and repeatable fresh-session testing. Use short, focused sets; compare standardized 20-shot tests across multiple sessions. Game 2/12 is a priority signal, not a stable estimate.
+2. **Finishing timing after separation:** maintain balance and control after beating the first defender; avoid starting the gather/takeoff too early. Work on the final-step rhythm and initiating the finish at an appropriate distance from the rim.
+3. **Controlled contact finishing:** progress from no-contact technique to light, predictable legal contact, then guided live contests. Protect the ball, keep a stable base and finish at a controlled angle. Never seek hard collisions or jump into defenders.
+4. **Help-defense reads:** choose finish, early kick-out, balanced short shot if open, or controlled stop/pivot/reset. The goal is a good possession, not forcing a layup on every drive.
+5. **Turnover reduction:** classify the 7 turnovers by cause before choosing a specific intervention. Prioritize scanning, pass timing and legal footwork if those are the main sources; do not assume every turnover is a dribble-control issue.
+6. **Retain PG strengths:** maintain first-defender separation, playmaking and rebounding. The 3 AST and 5 REB should not be lost in a points-only evaluation.
+### Workload / readiness
+- No extra hard contact or high-volume jump work immediately after this game. Check footwear traction, court conditions, foot/ankle comfort and next-day response. Coordinate the next session with club workload and recovery.
+- Do not use the low-traction shoes for high-speed finishing/jump work if they compromise grip or confidence; use suitable basketball footwear and a safe court surface.
