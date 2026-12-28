@@ -291,3 +291,21 @@ This is a dated decision log of coaching observations, hypotheses, priorities an
 ### Data and recovery notes
 - User-reported contact and footwear context are not independently verified. The play-by-play lists Gustaw Nieciąg (#34), but the supplied box score omits him; the event log is incomplete for reconstructing his full line.
 - No RPE, sleep, pain or next-day recovery information was supplied. Do not prescribe an additional hard contact or jump session immediately after this game. Check for soreness and ankle/foot symptoms, and prioritize recovery.
+
+## 2026-12-27 — Postgame review vs Elite Mosquitos
+### What the evidence says
+- Official line for Adam Zamorski (#8): 29:40, 6 PTS, 3/12 2PT (25%), 0 3PT attempts, 0/1 FT, 7 REB (4 OFF, 3 DEF), 1 AST, 3 STL, 4 TO, 0 PF, EFF 3.
+- Defensive activity and rebounding were the standout positives: 7 rebounds (including 4 offensive) and 3 steals. User reports second overall in rebounds and tied third in steals across both teams; this cannot be independently checked without the opponent box score.
+- User says first three attempts were poor decisions: drive without a clear plan/setup, then rushed and unbalanced shots from too far away rather than a controlled stop and stable release. He felt later attempts/actions were better. Preserve this distinction: shot selection and balance are the immediate coaching issue, not proof of a permanent shooting-mechanics problem.
+- User reports too much right-side attacking and too few drives from the middle, making his route predictable and easier to close. This is a useful tactical correction.
+- User mentions a possible and-one not awarded and a final close shot that rolled out. Keep these as subjective context; official box score remains 6 points and does not justify adding hypothetical points.
+- Four turnovers need cause classification; no breakdown was provided.
+### Coaching decisions
+1. **Opening shot quality:** first create a clear advantage. On a drive, identify the defender's position and help; if the lane is not there, do not force a distant off-balance shot. Use a controlled two-foot stop or balanced one-two stop, square/align naturally, and shoot only if space and balance are present; otherwise pass, pivot or reset.
+2. **Attack from the middle:** deliberately vary the point of attack—middle slot, right side and left side. Add middle-entry reps in practice: attack the top/slot, read the first defender and nail/help defender, then choose finish, kick-out or controlled stop. Do not replace one predictable route with another; read the defense.
+3. **Keep the defensive/rebounding strengths:** continue active hands without gambling out of position, box out and pursue the ball. Four offensive rebounds and three steals are valuable contributions in this game.
+4. **Turnover diagnosis:** record the cause of each of the four turnovers (bad pass/read, travel/pivot/footwork, dribble loss/contact, offensive foul or other) before selecting corrective drills.
+5. **Track shot quality, not just makes:** for the next games, note first-three-attempt decisions, shot location, balance, contest and whether the possession created an advantage. The 3/12 result is a single-game sample, not a stable percentage.
+### Team context and data limits
+- Szóstka totals: 48 PTS, 22/53 2PT (41.5%), 1/6 3PT (16.7%), 1/7 FT (14.3%), 38 REB (9 OFF, 27 DEF), 13 AST, 25 TO, 3 BLK, 5 STL, 16 PF.
+- Opponent score, opponent box score and play-by-play were not supplied. No final result or opponent-wide ranking can be verified from this data alone.
