@@ -112,3 +112,13 @@
 - Positive PG evidence: 3 assists, 5 rebounds and second-highest minutes in the game (33:47, user-reported summary ranking).
 - Current emphasis: free-throw routine, balanced finishing timing after separation, controlled contact progression, second-defender reads and turnover-cause classification. Preserve playmaking and first-defender separation.
 - Single-game evidence; official box score is primary for statistics, user narrative supplies contact/footwear context.
+
+## 2026-12-27 — Game vs Elite Mosquitos
+- Official box-score line for Adam Zamorski (#8): 29:40, 6 PTS, 3/12 2PT (25%), 0 3PT attempts, 0/1 FT, 7 REB (3 DEF, 4 OFF), 1 AST, 0 BLK, 3 STL, 4 TO, 0 PF, EFF 3.
+- User reports finishing second overall in rebounds and tied third overall in steals across both teams. The supplied team box score confirms 7 rebounds and 3 steals; opponent player rows were not supplied here, so the cross-game rankings remain user-reported.
+- Defensive impact and rebounding were clear positives: 7 boards including 4 offensive rebounds, plus 3 steals, in 29:40.
+- Offensive review (user report): first three shots were low-quality decisions—drives without a clear plan/feint followed by rushed or unbalanced attempts from too far out. Shot quality improved later. User also reports an apparent missed opportunity for an and-one and a final close attempt that rolled out; these are subjective game observations and are not added to official scoring.
+- User noticed attacking predominantly from the right side rather than using the middle, allowing defenders to close off a predictable route. Develop central attacks and varied starting points while retaining both-side balance.
+- Team box score: 48 PTS, 22/53 2PT (41.5%), 1/6 3PT (16.7%), 1/7 FT (14.3%), 38 REB (9 OFF, 27 DEF), 13 AST, 25 TO, 3 BLK, 5 STL, 16 PF. Opponent score and opponent box score were not provided, so no result or opponent comparison is recorded.
+- Main next priorities: improve early-possession shot selection and balance; attack from the middle as well as either side; keep rebounding/defensive activity; classify the 4 turnovers before prescribing a specific fix.
+- Single-game sample; official box score is primary for recorded stats, while shot-quality and tactical observations are athlete-reported.
