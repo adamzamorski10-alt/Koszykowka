@@ -191,3 +191,13 @@ Competition: DALK Junior U17 2026/27; team: UKS Szóstka Wrocław; position: PG 
 - Free throws: 2/12 in the game. This is a high-priority game-performance signal, but one game is too small to establish a stable FT percentage. Compare cautiously with the non-standardized 16/20 practice result from Dec 14.
 - Playmaking/rebounding: 3 AST and 5 REB are positive PG contributions; 7 TO remains a major issue. Turnover causes were not classified in the supplied summary.
 - Data note: play-by-play includes Gustaw Nieciąg (#34), omitted from the supplied box-score player list. His event log includes a made 2PT basket and assists; do not infer a complete individual stat line.
+
+## 2026-12-27 — Official game metrics vs Elite Mosquitos
+- Adam Zamorski (#8): 29:40, 6 PTS, 3/12 2PT (25%), 0 3PT attempts, 0/1 FT, 7 REB (3 DEF, 4 OFF), 1 AST, 0 BLK, 3 STL, 4 TO, 0 PF, EFF 3.
+- Rebounding: 7 total, including 4 offensive rebounds. User reports second-most rebounds across both teams; opponent box score was not supplied, so ranking is not independently verified.
+- Defense: 3 steals. User reports this was tied for third-most across both teams; opponent box score was not supplied, so ranking is not independently verified.
+- Shooting/shot selection: official 3/12 2PT (25%), no 3PT attempts and 0/1 FT. User identifies the first three attempts as rushed/low-quality, unbalanced shots after drives without a clear setup; he felt shot quality improved later. This is a one-game sample and does not establish a stable shooting level.
+- Tactical creation: user reports attacking mostly from the right side and too rarely from the middle, making his route more predictable/easier to close. Track attack entry location (middle/right/left), defender beaten, help response and final decision in future games.
+- Ball security: 4 turnovers; causes not provided. Classify before assigning a specific skill intervention.
+- Team totals: 48 PTS, 22/53 2PT (41.5%), 1/6 3PT (16.7%), 1/7 FT (14.3%), 38 REB (9 OFF, 27 DEF), 13 AST, 25 TO, 3 BLK, 5 STL, 16 PF.
+- Data quality: only the Szóstka team box score was supplied; opponent score/player lines and play-by-play are unavailable. User-reported cross-team rankings and qualitative shot observations are retained as such.
