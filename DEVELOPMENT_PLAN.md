@@ -181,3 +181,21 @@ Following the DALK game vs Dijo Polkąty, adjust priorities based on the officia
 ### Workload / readiness
 - No extra hard contact or high-volume jump work immediately after this game. Check footwear traction, court conditions, foot/ankle comfort and next-day response. Coordinate the next session with club workload and recovery.
 - Do not use the low-traction shoes for high-speed finishing/jump work if they compromise grip or confidence; use suitable basketball footwear and a safe court surface.
+
+## Postgame adjustment — 2026-12-27 vs Elite Mosquitos
+### New evidence
+- Official line: 29:40, 6 PTS, 3/12 2PT (25%), 0 3PT attempts, 0/1 FT, 7 REB (4 OFF, 3 DEF), 1 AST, 3 STL, 4 TO, 0 PF, EFF 3.
+- Defensive/rebounding contribution was strong: 7 rebounds and 3 steals. User reports second overall in rebounds and tied third in steals across both teams, but opponent box score was not supplied to verify rankings.
+- User identifies first three attempts as low-quality decisions: drives without a clear setup/plan followed by rushed, unbalanced shots from too far away. He reports improved execution later.
+- User reports over-reliance on right-side attacks and too few middle drives, making his route predictable/easier to close.
+- Four turnovers were recorded; causes are unknown. No opponent score or play-by-play supplied.
+### Updated priority order
+1. **Shot selection and balance:** eliminate rushed attempts after a drive. Create a real advantage first; if the lane closes, use a controlled stop/pivot and reset or pass. Shoot the pull-up only when balanced, aligned and sufficiently open. Review the first three shot decisions in future games.
+2. **Central attack and route variety:** train middle-slot attacks alongside right- and left-side entries. Read the first defender and help defender rather than forcing a predetermined direction or move. Keep both sides in the package.
+3. **Retain defensive/rebounding impact:** maintain active but disciplined hands, box-out positioning and pursuit of offensive rebounds. The 7 REB (4 OFF) and 3 STL are positive game evidence.
+4. **Turnover classification:** identify the cause of each turnover before prescribing more handle work; distinguish passing/read errors, footwork/travel, dribble loss/contact and offensive fouls.
+5. **Continue collecting shooting evidence:** 3/12 2PT is one game, with the first three attempts specifically described as poor decisions. Track shot quality, balance, location and contest—not just raw percentage. No 3PT attempts were recorded in this game.
+### Next practical emphasis
+- In the next skill session, use a short decision block: start from middle slot, right slot and left slot; attack at game pace, read a designated help defender, and finish only with a viable angle. If the lane is closed, stop under control and make the pass/reset. Keep total reps modest and technically clean.
+- Continue ordinary defensive/rebounding work in team practice; no need to add a separate high-volume conditioning or jumping block based on this box score.
+- Reassess after more than one game; this single performance does not establish a new long-term shooting or defensive baseline.
